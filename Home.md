@@ -1,6 +1,6 @@
-# Ansible Cloud Bootstrap Collection
+## Overview
 
-Collection to bootstrap new instances
+Ansible Collection to bootstrap new instances
 
 ## Contents
 - First-run role for cloud instances (Installing updates, etc.)
